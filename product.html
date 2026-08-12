@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product | Nova Home</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <h2>
+            <a href="index.html">NOVA HOME</a>
+        </h2>
+
+        <ul>
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="shop.html">Shop</a>
+            </li>
+
+            <li>
+                <a href="index.html#about">About</a>
+            </li>
+
+            <li>
+                <a href="index.html#contact">Contact</a>
+            </li>
+
+            <li>
+               <a href="cart.html" class="cart-link">
+    🛒 Cart <span id="cartCount">0</span>
+</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- PRODUCT DETAILS -->
+
+    <main class="product-page">
+
+        <div class="product-details-container">
+
+            <!-- PRODUCT IMAGE -->
+
+            <div class="product-details-image">
+
+                <img
+                    id="productImage"
+                    src=""
+                    alt=""
+                >
+
+            </div>
+
+
+            <!-- PRODUCT INFORMATION -->
+
+            <div class="product-details-info">
+
+                <p
+                    class="shop-product-category"
+                    id="productCategory"
+                >
+                </p>
+
+                <h1 id="productName">
+                </h1>
+
+                <p
+                    class="product-details-price"
+                    id="productPrice"
+                >
+                </p>
+
+                <div class="product-divider"></div>
+
+                <p
+                    class="product-description"
+                    id="productDescription"
+                >
+                </p>
+
+
+                <!-- QUANTITY -->
+
+                <div class="product-quantity">
+
+                    <span>Quantity</span>
+
+                    <div class="quantity-selector">
+
+                        <button id="decreaseQuantity">
+                            −
+                        </button>
+
+                        <span id="productQuantity">
+                            1
+                        </span>
+
+                        <button id="increaseQuantity">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ADD TO CART -->
+
+                <button
+                    class="product-add-cart"
+                    id="productAddCart"
+                >
+                    ADD TO CART
+                </button>
+
+
+                <a
+                    href="shop.html"
+                    class="back-to-shop"
+                >
+                    ← Back to Shop
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

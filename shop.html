@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | Nova Home</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <nav>
+
+        <h2>
+            <a href="index.html">NOVA HOME</a>
+        </h2>
+
+        <ul>
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="shop.html">Shop</a>
+            </li>
+
+            <li>
+                <a href="index.html#about">About</a>
+            </li>
+
+            <li>
+                <a href="index.html#contact">Contact</a>
+            </li>
+              <li>
+    <a href="cart.html" class="cart-link">
+    🛒 Cart <span id="cartCount">0</span>
+</a>
+</li>
+        </ul>
+
+    </nav>
+
+
+    <!-- =========================
+         SHOP HERO
+    ========================== -->
+
+    <section class="shop-hero">
+
+        <div>
+
+            <p class="shop-label">
+                THE NOVA HOME COLLECTION
+            </p>
+
+            <h1>
+                Shop Furniture
+            </h1>
+
+            <p>
+                Thoughtfully designed pieces for
+                beautiful everyday living.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SHOP
+    ========================== -->
+
+    <section class="shop-section">
+
+        <div class="shop-header">
+
+            <div>
+
+                <p class="shop-label">
+                    OUR COLLECTION
+                </p>
+
+                <h2>
+                    All Furniture
+                </h2>
+
+            </div>
+
+
+            <!-- Sort -->
+
+            <div class="sort-container">
+
+                <label for="sort">
+                    Sort by
+                </label>
+
+                <select id="sort">
+
+                    <option value="default">
+                        Featured
+                    </option>
+
+                    <option value="low">
+                        Price: Low to High
+                    </option>
+
+                    <option value="high">
+                        Price: High to Low
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             CATEGORY FILTERS
+        ========================== -->
+
+        <div class="shop-filters">
+
+            <button class="filter-btn active" data-category="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-category="living">
+                Living Room
+            </button>
+
+            <button class="filter-btn" data-category="bedroom">
+                Bedroom
+            </button>
+
+            <button class="filter-btn" data-category="dining">
+                Dining
+            </button>
+
+            <button class="filter-btn" data-category="office">
+                Office
+            </button>
+
+            <button class="filter-btn" data-category="kitchen">
+                Kitchen
+            </button>
+
+        </div>
+
+
+        <!-- =========================
+             PRODUCTS
+        ========================== -->
+
+        <div class="shop-product-grid" id="productGrid">
+
+
+            <!-- Product 1 -->
+
+          <div
+    class="shop-product-card"
+    data-category="living"
+    data-price="64586.28"
+    data-product="luna"
+>
+
+    <div class="shop-product-image">
+
+        <img
+            src="images/products/luna-sofa.png"
+            class="product-image"
+            alt="Luna Sofa"
+        >
+
+       <video 
+    class="product-video"
+    muted
+    loop
+    playsinline
+    preload="auto"
+
+        >
+<source src="images/products/videos/Luna-vid.mp4" type="video/mp4">
+        </video>
+
+    </div>
+
+
+    <div class="shop-product-info">
+
+        <p class="shop-product-category">
+            Living Room
+        </p>
+
+        <h3>
+            Luna Sofa
+        </h3>
+
+        <p class="shop-product-price">
+            64,586.28 EGP
+        </p>
+
+        <button class="add-cart-btn">
+            Add to Cart
+        </button>
+
+    </div>
+
+</div>
+
+            <!-- Product 2 -->
+
+           <div
+    class="shop-product-card"
+    data-category="bedroom"
+    data-price="44748"
+    data-product="oslo"
+>
+
+                <div class="shop-product-image">
+
+                    <img
+                        src="images/products/oslo-bed.png"
+                        alt="Modern Bedroom Bed"
+                    >
+                      <video 
+    class="product-video"
+    muted
+    loop
+    playsinline
+    preload="auto"
+
+        >
+<source src="images/products/videos/oslo-vid.mp4" type="video/mp4">
+        </video>
+                </div>
+
+                <div class="shop-product-info">
+
+                    <p class="shop-product-category">
+                        Bedroom
+                    </p>
+
+                    <h3>
+                        Oslo Bed
+                    </h3>
+
+                    <p class="shop-product-price">
+                        44,748 EGP
+                    </p>
+
+                    <button class="add-cart-btn">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 3 -->
+
+         <div
+    class="shop-product-card"
+    data-category="dining"
+   data-price="39900"
+    data-product="aria"
+>
+
+                <div class="shop-product-image">
+
+                   <img src="images/products/Aria-Dining-Table.png"
+                    alt="Aria Dining Table">
+ <video 
+    class="product-video"
+    muted
+    loop
+    playsinline
+    preload="auto"
+
+        >
+<source src="images/products/videos/Aria vid.mp4" type="video/mp4">
+        </video>
+                </div>
+
+                <div class="shop-product-info">
+
+                    <p class="shop-product-category">
+                        Dining
+                    </p>
+
+                    <h3>
+                        Aria Dining Table
+                    </h3>
+
+                    <p class="shop-product-price">
+                           39,900 EGP
+                    </p>
+
+                    <button class="add-cart-btn">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 4 -->
+
+           <div
+    class="shop-product-card"
+    data-category="office"
+   data-price="30000"
+    data-product="nova"
+>
+
+                <div class="shop-product-image">
+
+                    <img
+                        src="images/products/Nova Desk.png"
+                        alt="Modern Office Desk"
+                    >
+ <video 
+    class="product-video"
+    muted
+    loop
+    playsinline
+    preload="auto"
+
+        >
+<source src="images/products/videos/Nova-vid.mp4" type="video/mp4">
+        </video>
+                </div>
+
+                <div class="shop-product-info">
+
+                    <p class="shop-product-category">
+                        Office
+                    </p>
+
+                    <h3>
+                        Nova Desk
+                    </h3>
+
+                    <p class="shop-product-price">
+                        30,000 EGP
+
+                    </p>
+
+                    <button class="add-cart-btn">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    NOVA HOME
+                </a>
+
+                <p>
+                    Thoughtfully designed furniture
+                    for the way you live.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Shop</h3>
+
+                <a href="shop.html">Living Room</a>
+                <a href="shop.html">Bedroom</a>
+                <a href="shop.html">Dining</a>
+                <a href="shop.html">Office</a>
+                <a href="shop.html">Kitchen</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Company</h3>
+
+                <a href="index.html#about">About Us</a>
+                <a href="index.html#contact">Contact</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Help</h3>
+
+              <a href="shipping.html">Shipping & Delivery</a>
+<a href="returns.html">Returns</a>
+<a href="faq.html">FAQ</a>
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Nova Home. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+<!-- VIDEO POPUP -->
+
+<div id="videoModal" class="video-modal">
+
+    <div class="video-modal-overlay"></div>
+
+    <div class="video-modal-content">
+
+        <button
+            id="closeVideoModal"
+            class="video-modal-close"
+        >
+            ×
+        </button>
+
+        <h2 id="modalVideoTitle"></h2>
+
+       <video
+    id="modalVideo"
+    controls
+    playsinline
+    preload="metadata"
+></video>
+
+    </div>
+
+</div>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
